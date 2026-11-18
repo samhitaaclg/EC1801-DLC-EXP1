@@ -84,6 +84,8 @@ was minimized to F=B'D'+BD.
 and successfully implemented using Verilog HDL.
 
 ## OUTPUT
+<img width="1600" height="900" alt="WhatsApp Image 2026-11-18 at 9 57 16 AM" src="https://github.com/user-attachments/assets/330db368-fd0a-4eff-9c4a-2bf11ab461c6" />
+
 
 
 
